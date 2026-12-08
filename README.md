@@ -24,4 +24,4 @@ python -m streamlit run app.py
 
 ## Application Screenshot
 
-![Water Quality Prediction Dashboard](dashboard.img)
+![Water Quality Prediction Dashboard](dashboard.img.png)
