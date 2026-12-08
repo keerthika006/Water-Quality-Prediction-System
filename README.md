@@ -1,2 +1,27 @@
-# Water-Quality-Prediction-System
-A Machine Learning-based application to predict water potability using Python, Scikit-learn and Streamlit.
+## Technologies Used
+
+- Python
+- Streamlit
+- Pandas
+- NumPy
+- Scikit-learn
+- Joblib
+- OpenPyXL
+
+## Installation
+
+Install the required Python packages using:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Application
+
+```bash
+python -m streamlit run app.py
+```
+
+## Application Screenshot
+
+![Water Quality Prediction Dashboard](images/dashboard.png)
